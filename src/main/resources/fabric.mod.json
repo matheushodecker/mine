@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "project_harbinger",
+  "version": "${version}",
+  "name": "Project Harbinger",
+  "description": "Uma simulação de evento de extinção com renderização volumétrica.",
+  "authors": [ "Seu Nome" ],
+  "license": "MIT",
+  "icon": "assets/project_harbinger/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [ "com.yourname.harbinger.ProjectHarbinger" ],
+    "client": [ "com.yourname.harbinger.ProjectHarbingerClient" ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "fabric-api": "*",
+    "minecraft": "1.21.5",
+    "iris": ">=1.7.0"
+  }
+}
